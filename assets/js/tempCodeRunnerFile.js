@@ -1,0 +1,2 @@
+
+  // Evento Escanear
